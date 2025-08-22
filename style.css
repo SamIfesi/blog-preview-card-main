@@ -1,0 +1,134 @@
+@supports (font-variation-settings: normal) {
+  @font-face {
+    font-family: Figtree;
+    src: url("./assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+:root {
+  --bg-yellow: hsl(47, 88%, 63%);
+  --bg-white: hsl(0, 0%, 100%);
+  --text-gray: hsl(0, 0%, 42%);
+  --text-gray-dark: hsl(0, 0%, 7%);
+  --wght-500: 500;
+  --wght-800: 800;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Figtree";
+  font-size: 1em;
+  color: var(--text-gray-dark);
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: var(--bg-yellow);
+}
+@media (max-width: 1640px) {
+  .container {
+    padding: 20px;
+    margin: 0 30px;
+    width: 350px;
+
+    background: var(--bg-white);
+    box-shadow: 10px 7px 1px rgb(0, 0, 0);
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .img {
+    border-radius: 15px;
+    width: 310px;
+    height: auto;
+  }
+  .learn {
+    background: var(--bg-yellow);
+    font-weight: var(--wght-800);
+    padding: 7px 13px;
+    border-radius: 5px;
+    width: fit-content;
+
+    cursor: pointer;
+  }
+  .pub {
+    font-weight: var(--wght-500);
+    letter-spacing: -0.2px;
+  }
+  .topic {
+    font-size: 1.3em;
+    font-weight: var(--wght-800);
+    cursor: pointer;
+    transition: background 0.5s ease;
+  }
+  .topic:hover {
+    color: var(--bg-yellow);
+  }
+  .sente {
+    color: var(--text-gray);
+    font-size: 0.95em;
+    letter-spacing: -0.2px;
+  }
+  .greg {
+    font-weight: var(--wght-800);
+  }
+
+  .designer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+  }
+  .icon {
+    height: auto;
+    width: 40px;
+  }
+}
+@media (max-width: 375px) {
+  .container {
+    width: 330px;
+  }
+  .img {
+    width: 290px;
+  }
+}
+@media (max-width: 320px) {
+  .container {
+    margin: 0 10px;
+    width: 280px;
+
+    gap: 15px;
+  }
+  .img {
+    width: 240px;
+  }
+  .learn {
+    font-size: 0.9em;
+  }
+  .topic {
+    font-size: 1.1em;
+  }
+  .designer {
+    gap: 10px;
+  }
+}
+.attribution {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
