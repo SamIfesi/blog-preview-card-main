@@ -41,6 +41,7 @@ main {
 
     background: var(--bg-white);
     box-shadow: 10px 7px 1px rgb(0, 0, 0);
+    border: 2px solid black;
     border-radius: 20px;
 
     display: flex;
