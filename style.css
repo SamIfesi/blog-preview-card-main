@@ -34,7 +34,7 @@ main {
   background: var(--bg-yellow);
 }
 @media (max-width: 1640px) {
-  .container {
+  .card {
     padding: 20px;
     margin: 0 30px;
     width: 350px;
@@ -74,7 +74,7 @@ main {
   .topic:hover {
     color: var(--bg-yellow);
   }
-  .sente {
+  .about {
     color: var(--text-gray);
     font-size: 0.95em;
     letter-spacing: -0.2px;
@@ -95,7 +95,7 @@ main {
   }
 }
 @media (max-width: 375px) {
-  .container {
+  .card {
     width: 330px;
   }
   .img {
@@ -103,7 +103,7 @@ main {
   }
 }
 @media (max-width: 320px) {
-  .container {
+  .card {
     margin: 0 10px;
     width: 280px;
 
